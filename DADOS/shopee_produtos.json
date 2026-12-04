@@ -1,0 +1,7002 @@
+[
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 103.26,
+    "nota": 3.8,
+    "vendas": 248
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": -2317.08,
+    "nota": 3.5,
+    "vendas": 2151
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 123.5,
+    "nota": 4.7,
+    "vendas": 2019
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1958.33,
+    "nota": 3.5,
+    "vendas": 2149
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2068.81,
+    "nota": 4.4,
+    "vendas": 3109
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 275.76,
+    "nota": 3.4,
+    "vendas": 1727
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 157.38,
+    "nota": 3.9,
+    "vendas": 3055
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 792.64,
+    "nota": 4.1,
+    "vendas": 3558
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 151.75,
+    "nota": 3.5,
+    "vendas": 1076
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2311.32,
+    "nota": 3.9,
+    "vendas": 3070
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 238.14,
+    "nota": 5.0,
+    "vendas": 2008
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1093.61,
+    "nota": 4.3,
+    "vendas": 4391
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 176.57,
+    "nota": 3.8,
+    "vendas": 441
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 276.49,
+    "nota": 4.8,
+    "vendas": 4168
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 102.39,
+    "nota": 3.6,
+    "vendas": 671
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 508.08,
+    "nota": 4.3,
+    "vendas": 1376
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 76.68,
+    "nota": 4.8,
+    "vendas": 4176
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 49.87,
+    "nota": 4.0,
+    "vendas": 2641
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 171.73,
+    "nota": 4.5,
+    "vendas": 4058
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 421.54,
+    "nota": 3.9,
+    "vendas": 304
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2337.39,
+    "nota": 3.6,
+    "vendas": 1925
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 125.73,
+    "nota": 4.0,
+    "vendas": 3094
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 78.81,
+    "nota": 4.7,
+    "vendas": 2090
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 255.07,
+    "nota": 4.6,
+    "vendas": 2422
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 703.74,
+    "nota": 3.6,
+    "vendas": 342
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 702.09,
+    "nota": 3.8,
+    "vendas": 3700
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 682.02,
+    "nota": 3.9,
+    "vendas": 4080
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": -211.11,
+    "nota": 3.2,
+    "vendas": 3623
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 173.88,
+    "nota": 3.3,
+    "vendas": 680
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 179.62,
+    "nota": 4.1,
+    "vendas": 645
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 461.32,
+    "nota": 3.4,
+    "vendas": 589
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 41.61,
+    "nota": 3.6,
+    "vendas": 1615
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 843.74,
+    "nota": 3.7,
+    "vendas": 2253
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2792.37,
+    "nota": 5.0,
+    "vendas": 4454
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 329.15,
+    "nota": 3.7,
+    "vendas": 2844
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "",
+    "valor": 162.35,
+    "nota": 4.7,
+    "vendas": 102
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 485.41,
+    "nota": 5.0,
+    "vendas": 1227
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 126.18,
+    "nota": 4.5,
+    "vendas": 1724
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 415.81,
+    "nota": 4.3,
+    "vendas": 3844
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 155.73,
+    "nota": 3.8,
+    "vendas": 708
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 258.52,
+    "nota": 4.0,
+    "vendas": 3426
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2542.51,
+    "nota": 4.7,
+    "vendas": 251
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 43.41,
+    "nota": 4.8,
+    "vendas": 2508
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 115.21,
+    "nota": 4.7,
+    "vendas": 2910
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 207.18,
+    "nota": 4.0,
+    "vendas": 3309
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": "indisponível",
+    "nota": 3.8,
+    "vendas": 195
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 99.14,
+    "nota": 4.9,
+    "vendas": 1264
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 235.54,
+    "nota": 4.6,
+    "vendas": 3207
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 125.0,
+    "nota": 3.9,
+    "vendas": 4383
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 124.2,
+    "nota": 3.4,
+    "vendas": 3703
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 285.41,
+    "nota": 3.4,
+    "vendas": 859
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 916.12,
+    "nota": 3.3,
+    "vendas": 4007
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1153.28,
+    "nota": 3.3,
+    "vendas": 3166
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 142.97,
+    "nota": 3.7,
+    "vendas": 4300
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4228.84,
+    "nota": 3.9,
+    "vendas": 95
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2061.87,
+    "nota": 4.8,
+    "vendas": 3208
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2586.58,
+    "nota": 3.4,
+    "vendas": 3432
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 500.16,
+    "nota": 3.9,
+    "vendas": 1696
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 147.22,
+    "nota": 3.8,
+    "vendas": 3894
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2281.1,
+    "nota": 4.9,
+    "vendas": 1667
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 86.14,
+    "nota": 4.0,
+    "vendas": 1657
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1529.71,
+    "nota": 4.0,
+    "vendas": 3275
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 77.64,
+    "nota": 4.1,
+    "vendas": 4026
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 689.61,
+    "nota": 3.3,
+    "vendas": 751
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 168.32,
+    "nota": 4.9,
+    "vendas": 2845
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 202.09,
+    "nota": 4.6,
+    "vendas": 3208
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 78.04,
+    "nota": 4.7,
+    "vendas": 3405
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 167.99,
+    "nota": 4.3,
+    "vendas": 3544
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 669.98,
+    "nota": 4.4,
+    "vendas": 787
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 149.9,
+    "nota": 3.3,
+    "vendas": 1298
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 454.97,
+    "nota": 4.2,
+    "vendas": 551
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 194.57,
+    "nota": 4.8,
+    "vendas": 4047
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 105.84,
+    "nota": 4.2,
+    "vendas": 3025
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4694.26,
+    "nota": 4.1,
+    "vendas": "muitas"
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 88.31,
+    "nota": 3.7,
+    "vendas": 4150
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 985.39,
+    "nota": 3.3,
+    "vendas": 3788
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 132.03,
+    "nota": 3.9,
+    "vendas": 1597
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 116.62,
+    "nota": 3.7,
+    "vendas": 1123
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 243.99,
+    "nota": 4.0,
+    "vendas": 3784
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3652.94,
+    "nota": 8.5,
+    "vendas": 3590
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 128.53,
+    "nota": 3.7,
+    "vendas": 1326
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2466.97,
+    "nota": 4.3,
+    "vendas": 1456
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 138.26,
+    "nota": 4.5,
+    "vendas": 1384
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4564.25,
+    "nota": 3.2,
+    "vendas": 2243
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 127.12,
+    "nota": 3.5,
+    "vendas": 287
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 909.45,
+    "nota": 4.0,
+    "vendas": 396
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 277.92,
+    "nota": 4.4,
+    "vendas": 847
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 149.49,
+    "nota": 4.0,
+    "vendas": 43
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1096.97,
+    "nota": 4.6,
+    "vendas": 2050
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 57.24,
+    "nota": 3.6,
+    "vendas": 136
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 74.62,
+    "nota": 3.2,
+    "vendas": 1579
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 953.68,
+    "nota": 3.6,
+    "vendas": 796
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 791.51,
+    "nota": 3.5,
+    "vendas": 3410
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 68.62,
+    "nota": 3.8,
+    "vendas": 1557
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 62.53,
+    "nota": 4.2,
+    "vendas": 3510
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "",
+    "valor": 2259.08,
+    "nota": 3.4,
+    "vendas": 2654
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1815.05,
+    "nota": 4.4,
+    "vendas": 103
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 125.43,
+    "nota": 3.6,
+    "vendas": 2286
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "",
+    "valor": 261.05,
+    "nota": 3.3,
+    "vendas": 1795
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 83.48,
+    "nota": 4.3,
+    "vendas": 839
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 182.24,
+    "nota": 5.0,
+    "vendas": 1409
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 465.98,
+    "nota": 4.3,
+    "vendas": 3188
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1036.4,
+    "nota": 4.6,
+    "vendas": 1093
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 203.03,
+    "nota": 4.6,
+    "vendas": 2609
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 893.22,
+    "nota": 3.8,
+    "vendas": 3682
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 140.46,
+    "nota": 4.5,
+    "vendas": 4129
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 96.52,
+    "nota": 3.2,
+    "vendas": 178
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 76.42,
+    "nota": 3.4,
+    "vendas": 1941
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 136.3,
+    "nota": 3.6,
+    "vendas": 655
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 868.65,
+    "nota": 4.1,
+    "vendas": 1659
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 124.09,
+    "nota": 4.4,
+    "vendas": 1955
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 144.84,
+    "nota": 4.9,
+    "vendas": 2697
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 119.52,
+    "nota": 4.4,
+    "vendas": 329
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 88.29,
+    "nota": 3.9,
+    "vendas": 2368
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1173.09,
+    "nota": 4.5,
+    "vendas": 2812
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 169.79,
+    "nota": 3.3,
+    "vendas": 2039
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 169.79,
+    "nota": 3.3,
+    "vendas": 2039
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 74.77,
+    "nota": 4.0,
+    "vendas": 54
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4871.42,
+    "nota": 3.3,
+    "vendas": 1581
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1047.32,
+    "nota": 3.5,
+    "vendas": 1677
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 110.81,
+    "nota": 4.3,
+    "vendas": 1679
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 190.41,
+    "nota": 4.0,
+    "vendas": 3831
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 140.57,
+    "nota": 3.6,
+    "vendas": 3478
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2282.8,
+    "nota": 3.7,
+    "vendas": 3677
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 223.04,
+    "nota": 4.8,
+    "vendas": 3946
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4997.01,
+    "nota": 3.8,
+    "vendas": 3099
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4997.01,
+    "nota": 3.8,
+    "vendas": 3099
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 144.85,
+    "nota": 4.6,
+    "vendas": 167
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 136.24,
+    "nota": 3.3,
+    "vendas": 2464
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 70.84,
+    "nota": 4.2,
+    "vendas": 1444
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 382.69,
+    "nota": 3.8,
+    "vendas": 2325
+  },
+  {
+    "item": "  Mochila Executiva  ",
+    "cat": " Acessórios ",
+    "valor": 143.03,
+    "nota": 4.1,
+    "vendas": 2734
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 139.95,
+    "nota": 3.6,
+    "vendas": 1558
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1071.92,
+    "nota": 4.1,
+    "vendas": 3070
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 444.1,
+    "nota": 3.9,
+    "vendas": 3237
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 133.51,
+    "nota": 4.1,
+    "vendas": 588
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": -102.36,
+    "nota": 5.0,
+    "vendas": 1024
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 161.66,
+    "nota": 3.5,
+    "vendas": 3579
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 438.95,
+    "nota": 4.6,
+    "vendas": 2860
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 85.92,
+    "nota": 4.3,
+    "vendas": 3021
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 151.26,
+    "nota": 3.9,
+    "vendas": 3478
+  },
+  {
+    "item": "  Ventilador de Mesa  ",
+    "cat": " Eletrodomésticos ",
+    "valor": 127.15,
+    "nota": 4.1,
+    "vendas": 2965
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 268.48,
+    "nota": 3.3,
+    "vendas": 1216
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 415.08,
+    "nota": 4.9,
+    "vendas": 1212
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 363.54,
+    "nota": 4.2,
+    "vendas": 1327
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1120.54,
+    "nota": 3.4,
+    "vendas": 3153
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 150.28,
+    "nota": 5.0,
+    "vendas": 663
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 91.69,
+    "nota": 4.8,
+    "vendas": 1363
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 81.9,
+    "nota": 3.7,
+    "vendas": 4372
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1024.14,
+    "nota": 4.3,
+    "vendas": 3376
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 158.51,
+    "nota": 3.4,
+    "vendas": 2826
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 119.1,
+    "nota": 3.6,
+    "vendas": 3265
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 167.47,
+    "nota": 5.0,
+    "vendas": 4033
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1111.25,
+    "nota": 4.6,
+    "vendas": 3427
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 77.51,
+    "nota": 3.7,
+    "vendas": "3.535"
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1942.83,
+    "nota": 3.5,
+    "vendas": 1105
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2587.24,
+    "nota": 4.1,
+    "vendas": 908
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 715.88,
+    "nota": 3.6,
+    "vendas": 1651
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1088.88,
+    "nota": 4.7,
+    "vendas": 1576
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1088.88,
+    "nota": 4.7,
+    "vendas": 1576
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 287.05,
+    "nota": 3.4,
+    "vendas": 1365
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3978.83,
+    "nota": 3.9,
+    "vendas": 2272
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4054.71,
+    "nota": 4.3,
+    "vendas": 3919
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 488.51,
+    "nota": 3.4,
+    "vendas": 505
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 436.15,
+    "nota": 3.2,
+    "vendas": 347
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2239.87,
+    "nota": 4.6,
+    "vendas": 3082
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 70.41,
+    "nota": 4.9,
+    "vendas": 2182
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": "indisponível",
+    "nota": 3.8,
+    "vendas": 3523
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 219.21,
+    "nota": 4.8,
+    "vendas": 2587
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 220.05,
+    "nota": 4.4,
+    "vendas": 3105
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 58.76,
+    "nota": 3.8,
+    "vendas": 2710
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2052.69,
+    "nota": 4.8,
+    "vendas": 3296
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 156.79,
+    "nota": 4.9,
+    "vendas": 215
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 60.41,
+    "nota": 4.2,
+    "vendas": 2041
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 49.04,
+    "nota": 4.4,
+    "vendas": 3897
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 77.4,
+    "nota": 3.5,
+    "vendas": 2644
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1362.5,
+    "nota": 4.8,
+    "vendas": 2671
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 880.98,
+    "nota": 4.3,
+    "vendas": 3283
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 880.98,
+    "nota": 4.3,
+    "vendas": 3283
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 540.51,
+    "nota": 4.7,
+    "vendas": 827
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 134.1,
+    "nota": 4.3,
+    "vendas": 1177
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 90.72,
+    "nota": 4.6,
+    "vendas": 4138
+  },
+  {
+    "item": "  Smartphone Moto G  ",
+    "cat": " Celulares ",
+    "valor": 865.16,
+    "nota": 4.6,
+    "vendas": 2473
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": "R$ 1.059,62",
+    "nota": 5.0,
+    "vendas": 3829
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2512.81,
+    "nota": 4.9,
+    "vendas": "3.954"
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 912.16,
+    "nota": 3.6,
+    "vendas": 1401
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 963.7,
+    "nota": 3.4,
+    "vendas": 244
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2538.62,
+    "nota": 3.8,
+    "vendas": 3146
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 359.64,
+    "nota": 3.7,
+    "vendas": 3906
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 777.02,
+    "nota": 3.4,
+    "vendas": 4383
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 270.18,
+    "nota": 3.4,
+    "vendas": 2731
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 219.42,
+    "nota": 4.6,
+    "vendas": 534
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "",
+    "valor": 235.8,
+    "nota": 4.8,
+    "vendas": 3131
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 262.68,
+    "nota": 4.2,
+    "vendas": 3584
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 171.0,
+    "nota": 3.4,
+    "vendas": 723
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2130.14,
+    "nota": 4.5,
+    "vendas": 1546
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 162.16,
+    "nota": 4.2,
+    "vendas": 1048
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 267.48,
+    "nota": 4.2,
+    "vendas": 18
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 134.68,
+    "nota": 4.2,
+    "vendas": 3184
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 84.06,
+    "nota": 3.9,
+    "vendas": 1039
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 84.61,
+    "nota": 4.3,
+    "vendas": 878
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 115.18,
+    "nota": 4.7,
+    "vendas": 2593
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 144.68,
+    "nota": 3.7,
+    "vendas": 1798
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 489.7,
+    "nota": 3.5,
+    "vendas": 2326
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 141.45,
+    "nota": 4.7,
+    "vendas": 286
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 65.37,
+    "nota": 4.1,
+    "vendas": 1016
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 471.43,
+    "nota": 4.5,
+    "vendas": 3923
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 279.47,
+    "nota": 4.1,
+    "vendas": 3090
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1172.04,
+    "nota": 3.8,
+    "vendas": 1730
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1172.04,
+    "nota": 3.8,
+    "vendas": 1730
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2481.44,
+    "nota": 4.5,
+    "vendas": 2455
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1032.46,
+    "nota": 3.5,
+    "vendas": 181
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 288.27,
+    "nota": 4.0,
+    "vendas": 3883
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 54.53,
+    "nota": 3.9,
+    "vendas": 4329
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 128.97,
+    "nota": 4.5,
+    "vendas": 1603
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 202.97,
+    "nota": 3.9,
+    "vendas": 1077
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 250.78,
+    "nota": 4.2,
+    "vendas": "448"
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "",
+    "valor": 167.21,
+    "nota": 4.4,
+    "vendas": 1131
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 748.31,
+    "nota": 3.7,
+    "vendas": 1191
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2336.09,
+    "nota": 4.5,
+    "vendas": 79
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 53.96,
+    "nota": 4.2,
+    "vendas": 1214
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 162.58,
+    "nota": 4.0,
+    "vendas": 1383
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 853.72,
+    "nota": 5.0,
+    "vendas": 1476
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 861.38,
+    "nota": 4.1,
+    "vendas": 2777
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 87.76,
+    "nota": 3.5,
+    "vendas": 3314
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 158.04,
+    "nota": 3.6,
+    "vendas": 4007
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 170.72,
+    "nota": 4.9,
+    "vendas": 3080
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "",
+    "valor": 211.71,
+    "nota": 4.4,
+    "vendas": 739
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 790.82,
+    "nota": 4.4,
+    "vendas": 2259
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 263.68,
+    "nota": 3.9,
+    "vendas": 988
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2124.29,
+    "nota": 4.1,
+    "vendas": 4180
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 157.29,
+    "nota": 4.2,
+    "vendas": 3933
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 427.79,
+    "nota": 3.4,
+    "vendas": 1488
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 139.1,
+    "nota": 4.4,
+    "vendas": 3557
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 164.01,
+    "nota": 3.4,
+    "vendas": 525
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": "indisponível",
+    "nota": 4.6,
+    "vendas": 1519
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 155.66,
+    "nota": 3.2,
+    "vendas": 4399
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 79.57,
+    "nota": 4.1,
+    "vendas": 4420
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 200.55,
+    "nota": 4.4,
+    "vendas": 1704
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1027.68,
+    "nota": 3.5,
+    "vendas": 1479
+  },
+  {
+    "item": "",
+    "cat": "Celulares",
+    "valor": 1325.51,
+    "nota": 4.6,
+    "vendas": 1012
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 865.51,
+    "nota": 3.6,
+    "vendas": 1325
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4395.72,
+    "nota": 4.7,
+    "vendas": 291
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 5041.76,
+    "nota": 4.1,
+    "vendas": 2983
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 264.44,
+    "nota": 5.0,
+    "vendas": 5
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 176.27,
+    "nota": 4.9,
+    "vendas": 4260
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 169.06,
+    "nota": 4.0,
+    "vendas": 4022
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 167.78,
+    "nota": 4.8,
+    "vendas": 2889
+  },
+  {
+    "item": "",
+    "cat": "Informática",
+    "valor": 70.86,
+    "nota": 3.6,
+    "vendas": 816
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1002.49,
+    "nota": 3.6,
+    "vendas": 1545
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 120.53,
+    "nota": 4.7,
+    "vendas": 1104
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 71.21,
+    "nota": 4.3,
+    "vendas": 2277
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 140.61,
+    "nota": 4.0,
+    "vendas": 2093
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 382.88,
+    "nota": 4.8,
+    "vendas": 3282
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 594.13,
+    "nota": 3.7,
+    "vendas": 3489
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 156.8,
+    "nota": 3.6,
+    "vendas": 2211
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 267.61,
+    "nota": 3.5,
+    "vendas": 3053
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 94.99,
+    "nota": 4.7,
+    "vendas": 1348
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 100.31,
+    "nota": 3.8,
+    "vendas": 3557
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 116.02,
+    "nota": 4.3,
+    "vendas": 640
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 345.86,
+    "nota": 3.4,
+    "vendas": 4497
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 75.85,
+    "nota": 4.4,
+    "vendas": 2977
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 252.91,
+    "nota": 3.5,
+    "vendas": 1854
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 329.34,
+    "nota": 3.9,
+    "vendas": 1825
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 162.65,
+    "nota": 4.6,
+    "vendas": 1016
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2219.96,
+    "nota": 4.8,
+    "vendas": 4015
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2525.96,
+    "nota": 4.5,
+    "vendas": 2315
+  },
+  {
+    "item": "  Kit de Panelas  ",
+    "cat": " Casa e Cozinha ",
+    "valor": 275.18,
+    "nota": 3.4,
+    "vendas": 397
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2054.92,
+    "nota": 4.6,
+    "vendas": 1485
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 55.4,
+    "nota": 4.4,
+    "vendas": 4360
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 310.12,
+    "nota": 4.7,
+    "vendas": 3911
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 77.85,
+    "nota": 3.2,
+    "vendas": 4212
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 157.59,
+    "nota": 3.4,
+    "vendas": 3108
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 97.52,
+    "nota": 3.3,
+    "vendas": 3037
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 197.87,
+    "nota": 4.4,
+    "vendas": 3431
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 177.17,
+    "nota": 4.0,
+    "vendas": 2904
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 699.56,
+    "nota": 3.7,
+    "vendas": 3509
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 92.6,
+    "nota": 4.8,
+    "vendas": 1879
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 167.71,
+    "nota": 3.4,
+    "vendas": 2508
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 98.66,
+    "nota": 4.7,
+    "vendas": 656
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4654.88,
+    "nota": 4.9,
+    "vendas": 1357
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 75.58,
+    "nota": 4.5,
+    "vendas": 4042
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1516.18,
+    "nota": 4.0,
+    "vendas": 4172
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 121.59,
+    "nota": 4.1,
+    "vendas": 4366
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 121.59,
+    "nota": 4.1,
+    "vendas": 4366
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 115.09,
+    "nota": 4.0,
+    "vendas": 4382
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 132.1,
+    "nota": 5.0,
+    "vendas": 4331
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 934.34,
+    "nota": 4.3,
+    "vendas": 1385
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1038.23,
+    "nota": 4.6,
+    "vendas": 1848
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1862.65,
+    "nota": 4.7,
+    "vendas": "4.213"
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 58.03,
+    "nota": 4.0,
+    "vendas": 3110
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": "indisponível",
+    "nota": 3.4,
+    "vendas": 2051
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 337.77,
+    "nota": 4.7,
+    "vendas": 2381
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 158.93,
+    "nota": 3.7,
+    "vendas": 23
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 146.51,
+    "nota": 3.9,
+    "vendas": 2502
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 251.3,
+    "nota": 4.8,
+    "vendas": 3798
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 78.67,
+    "nota": 3.3,
+    "vendas": 53
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 68.9,
+    "nota": 3.7,
+    "vendas": 882
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1229.58,
+    "nota": 4.5,
+    "vendas": 3298
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 41.08,
+    "nota": 4.0,
+    "vendas": 1623
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4344.03,
+    "nota": 4.8,
+    "vendas": 3369
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2871.68,
+    "nota": 3.2,
+    "vendas": 2054
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 187.9,
+    "nota": 3.9,
+    "vendas": 2990
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 102.59,
+    "nota": 4.2,
+    "vendas": 2212
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2940.31,
+    "nota": 4.4,
+    "vendas": 3604
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1913.91,
+    "nota": 4.5,
+    "vendas": 52
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 56.79,
+    "nota": 4.5,
+    "vendas": 911
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2398.57,
+    "nota": 3.4,
+    "vendas": 3454
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 131.4,
+    "nota": 3.3,
+    "vendas": 1635
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": -536.01,
+    "nota": 5.0,
+    "vendas": 978
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 89.55,
+    "nota": 4.1,
+    "vendas": 1048
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 250.68,
+    "nota": 4.6,
+    "vendas": 3280
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 86.4,
+    "nota": 4.5,
+    "vendas": 3190
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 111.65,
+    "nota": 3.4,
+    "vendas": 178
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 113.79,
+    "nota": 4.1,
+    "vendas": 1942
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1063.13,
+    "nota": 3.8,
+    "vendas": 70
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 89.26,
+    "nota": 3.7,
+    "vendas": 681
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 81.74,
+    "nota": 3.5,
+    "vendas": 4193
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": -2000.67,
+    "nota": 4.6,
+    "vendas": 2163
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 163.54,
+    "nota": 4.7,
+    "vendas": 1630
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 494.08,
+    "nota": 4.7,
+    "vendas": 4120
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 61.88,
+    "nota": 5.0,
+    "vendas": 1223
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 163.95,
+    "nota": 3.9,
+    "vendas": 2248
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 3001.52,
+    "nota": 4.0,
+    "vendas": 1640
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4862.88,
+    "nota": 3.9,
+    "vendas": 4305
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 171.42,
+    "nota": 8.5,
+    "vendas": 1821
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 223.78,
+    "nota": 3.3,
+    "vendas": 3503
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 209.57,
+    "nota": 3.4,
+    "vendas": 2983
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 463.68,
+    "nota": 4.5,
+    "vendas": 2028
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 262.6,
+    "nota": 3.5,
+    "vendas": 9
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1056.7,
+    "nota": 3.8,
+    "vendas": 2342
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 423.5,
+    "nota": 4.3,
+    "vendas": 3534
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2002.88,
+    "nota": 4.1,
+    "vendas": 2743
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 137.54,
+    "nota": 4.4,
+    "vendas": 1072
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 218.36,
+    "nota": 4.7,
+    "vendas": "4.337"
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 66.67,
+    "nota": 4.4,
+    "vendas": 1725
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 86.15,
+    "nota": 4.8,
+    "vendas": 1073
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 271.72,
+    "nota": 3.4,
+    "vendas": 1565
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2791.45,
+    "nota": 4.9,
+    "vendas": 618
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 312.75,
+    "nota": 3.7,
+    "vendas": 3889
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2631.31,
+    "nota": 3.5,
+    "vendas": 1052
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2523.35,
+    "nota": 4.5,
+    "vendas": 2850
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 48.97,
+    "nota": 4.5,
+    "vendas": 3577
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4272.41,
+    "nota": 4.1,
+    "vendas": 4132
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1144.04,
+    "nota": 3.7,
+    "vendas": 1061
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 133.73,
+    "nota": 4.2,
+    "vendas": 1563
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 155.74,
+    "nota": 4.1,
+    "vendas": 4366
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 93.46,
+    "nota": 3.5,
+    "vendas": "4.177"
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 143.05,
+    "nota": 3.9,
+    "vendas": "muitas"
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2304.2,
+    "nota": 3.5,
+    "vendas": 1789
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 96.27,
+    "nota": 4.8,
+    "vendas": 4205
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 699.96,
+    "nota": 4.5,
+    "vendas": 2125
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 180.19,
+    "nota": 3.7,
+    "vendas": 2204
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 258.78,
+    "nota": 3.6,
+    "vendas": 4375
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 175.67,
+    "nota": 4.4,
+    "vendas": 2280
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": "indisponível",
+    "nota": 4.6,
+    "vendas": 2044
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2632.28,
+    "nota": 3.2,
+    "vendas": 2851
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 259.36,
+    "nota": 3.9,
+    "vendas": 686
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 204.77,
+    "nota": 3.7,
+    "vendas": 1099
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 102.79,
+    "nota": 3.7,
+    "vendas": 474
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 278.32,
+    "nota": 4.7,
+    "vendas": 1801
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 163.33,
+    "nota": 3.5,
+    "vendas": 133
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 316.88,
+    "nota": 4.8,
+    "vendas": 876
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 152.28,
+    "nota": 3.9,
+    "vendas": 2113
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 261.98,
+    "nota": 4.2,
+    "vendas": 3627
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 177.89,
+    "nota": 3.6,
+    "vendas": 3244
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 127.38,
+    "nota": 4.5,
+    "vendas": 3559
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 43.58,
+    "nota": 4.1,
+    "vendas": 4067
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2166.85,
+    "nota": 4.7,
+    "vendas": 1447
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2665.1,
+    "nota": 4.9,
+    "vendas": 1482
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 230.29,
+    "nota": "3,8",
+    "vendas": 1460
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 149.34,
+    "nota": 3.5,
+    "vendas": 1180
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4185.09,
+    "nota": 4.0,
+    "vendas": 3302
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2701.77,
+    "nota": 3.4,
+    "vendas": 101
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 59.83,
+    "nota": 3.9,
+    "vendas": 906
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1423.18,
+    "nota": 4.4,
+    "vendas": 363
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 118.13,
+    "nota": 3.4,
+    "vendas": 1173
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 258.86,
+    "nota": 4.6,
+    "vendas": "81"
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2538.03,
+    "nota": 4.7,
+    "vendas": 701
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2262.23,
+    "nota": 4.6,
+    "vendas": 3644
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2046.52,
+    "nota": 4.1,
+    "vendas": 2002
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1014.65,
+    "nota": 3.7,
+    "vendas": 4458
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2069.0,
+    "nota": 3.3,
+    "vendas": 4466
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 137.02,
+    "nota": 4.8,
+    "vendas": 3407
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 106.57,
+    "nota": 3.6,
+    "vendas": 1861
+  },
+  {
+    "item": "  Relógio Digital  ",
+    "cat": " Acessórios ",
+    "valor": 86.19,
+    "nota": 3.8,
+    "vendas": 2354
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 218.73,
+    "nota": 4.4,
+    "vendas": 925
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 405.19,
+    "nota": 3.4,
+    "vendas": 838
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 151.69,
+    "nota": 4.3,
+    "vendas": 974
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 57.5,
+    "nota": 4.9,
+    "vendas": 360
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 61.12,
+    "nota": 4.0,
+    "vendas": 2748
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 61.88,
+    "nota": 4.0,
+    "vendas": 2475
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 77.89,
+    "nota": 3.8,
+    "vendas": 856
+  },
+  {
+    "item": "  Air Fryer 5L  ",
+    "cat": " Eletrodomésticos ",
+    "valor": 459.82,
+    "nota": 4.4,
+    "vendas": 2179
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 199.24,
+    "nota": 4.6,
+    "vendas": 1222
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 218.11,
+    "nota": 3.5,
+    "vendas": 3664
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 154.85,
+    "nota": 8.5,
+    "vendas": 556
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2569.96,
+    "nota": 4.9,
+    "vendas": 2286
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 110.75,
+    "nota": 5.0,
+    "vendas": 1494
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 132.48,
+    "nota": 4.1,
+    "vendas": 3947
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 210.52,
+    "nota": 4.3,
+    "vendas": 2736
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 144.03,
+    "nota": 4.4,
+    "vendas": 2019
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 135.8,
+    "nota": 4.1,
+    "vendas": 4377
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": "R$ 465,28",
+    "nota": 4.7,
+    "vendas": 3155
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4424.3,
+    "nota": 4.0,
+    "vendas": 1801
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 153.17,
+    "nota": 3.9,
+    "vendas": 1670
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1235.51,
+    "nota": 4.1,
+    "vendas": 1099
+  },
+  {
+    "item": "  Notebook Essencial  ",
+    "cat": " Informática ",
+    "valor": 2103.54,
+    "nota": 3.8,
+    "vendas": 1146
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 157.62,
+    "nota": 4.7,
+    "vendas": 3454
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": -170.12,
+    "nota": 3.6,
+    "vendas": 1133
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2915.73,
+    "nota": 4.5,
+    "vendas": 3097
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 116.04,
+    "nota": 4.9,
+    "vendas": 3049
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1071.43,
+    "nota": 4.4,
+    "vendas": 609
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 515.77,
+    "nota": 4.8,
+    "vendas": 252
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 123.6,
+    "nota": 3.3,
+    "vendas": 636
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1332.28,
+    "nota": 4.7,
+    "vendas": 1231
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2175.06,
+    "nota": 3.5,
+    "vendas": 4325
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 208.96,
+    "nota": 4.0,
+    "vendas": 2768
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 769.81,
+    "nota": 4.5,
+    "vendas": 2354
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2190.21,
+    "nota": 4.8,
+    "vendas": 268
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 76.22,
+    "nota": 4.1,
+    "vendas": 94
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 156.66,
+    "nota": 4.4,
+    "vendas": 3726
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 322.72,
+    "nota": 3.7,
+    "vendas": 4116
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 171.95,
+    "nota": 4.0,
+    "vendas": 1289
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 468.01,
+    "nota": 4.1,
+    "vendas": 1030
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 125.39,
+    "nota": 4.3,
+    "vendas": 1798
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 123.97,
+    "nota": 4.5,
+    "vendas": 637
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 177.86,
+    "nota": 3.8,
+    "vendas": 3323
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 123.02,
+    "nota": 4.6,
+    "vendas": 3480
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2384.55,
+    "nota": 3.4,
+    "vendas": 2976
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 76.92,
+    "nota": 3.8,
+    "vendas": 1967
+  },
+  {
+    "item": "",
+    "cat": "Eletrodomésticos",
+    "valor": 140.49,
+    "nota": 3.4,
+    "vendas": 1740
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 57.59,
+    "nota": 4.8,
+    "vendas": 1542
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 267.7,
+    "nota": 4.9,
+    "vendas": 1973
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 340.16,
+    "nota": 4.2,
+    "vendas": "muitas"
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": "105,64",
+    "nota": 4.1,
+    "vendas": 398
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 196.23,
+    "nota": 3.8,
+    "vendas": 2926
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 186.31,
+    "nota": 4.1,
+    "vendas": 2581
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 151.27,
+    "nota": 5.0,
+    "vendas": 802
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 222.23,
+    "nota": 4.5,
+    "vendas": 832
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 88.74,
+    "nota": 3.5,
+    "vendas": 3135
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 474.2,
+    "nota": 4.7,
+    "vendas": 2381
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1923.14,
+    "nota": 4.0,
+    "vendas": 769
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 162.52,
+    "nota": 3.6,
+    "vendas": 1158
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 157.95,
+    "nota": 4.9,
+    "vendas": 4234
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": "indisponível",
+    "nota": 4.1,
+    "vendas": 2801
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 770.81,
+    "nota": 3.8,
+    "vendas": 2956
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 78.86,
+    "nota": 4.0,
+    "vendas": 3180
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 169.99,
+    "nota": 4.3,
+    "vendas": 619
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 133.03,
+    "nota": 5.0,
+    "vendas": 802
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1132.66,
+    "nota": 4.8,
+    "vendas": 4487
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4297.32,
+    "nota": 4.0,
+    "vendas": 1395
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 140.41,
+    "nota": 3.7,
+    "vendas": 2981
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 42.52,
+    "nota": 3.5,
+    "vendas": 3779
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 469.89,
+    "nota": 5.0,
+    "vendas": 3626
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 288.06,
+    "nota": 4.9,
+    "vendas": 4004
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 949.9,
+    "nota": 3.7,
+    "vendas": 3355
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 80.4,
+    "nota": 3.4,
+    "vendas": 3009
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 89.82,
+    "nota": 4.9,
+    "vendas": 3066
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4580.98,
+    "nota": 4.1,
+    "vendas": 2158
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 750.99,
+    "nota": 5.0,
+    "vendas": 472
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 154.54,
+    "nota": 4.5,
+    "vendas": 70
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 146.41,
+    "nota": 3.7,
+    "vendas": 1301
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 86.64,
+    "nota": 3.3,
+    "vendas": 3185
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 741.57,
+    "nota": 3.8,
+    "vendas": 3842
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 253.06,
+    "nota": 4.7,
+    "vendas": 898
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3804.18,
+    "nota": 3.4,
+    "vendas": 3256
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 80.17,
+    "nota": 3.8,
+    "vendas": 2604
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 270.99,
+    "nota": 4.1,
+    "vendas": 3906
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2300.45,
+    "nota": 3.3,
+    "vendas": 1280
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 401.21,
+    "nota": 3.6,
+    "vendas": 261
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 76.8,
+    "nota": 3.3,
+    "vendas": 2966
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 105.39,
+    "nota": 3.6,
+    "vendas": 1737
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1511.72,
+    "nota": 4.4,
+    "vendas": 2215
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": "indisponível",
+    "nota": 3.4,
+    "vendas": 572
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 386.23,
+    "nota": 3.7,
+    "vendas": 3703
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 90.7,
+    "nota": 4.4,
+    "vendas": 2130
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2460.68,
+    "nota": 3.4,
+    "vendas": 3515
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 268.25,
+    "nota": 3.7,
+    "vendas": 1631
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 57.84,
+    "nota": 4.1,
+    "vendas": 4391
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 198.28,
+    "nota": 4.9,
+    "vendas": 3583
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 57.31,
+    "nota": 4.2,
+    "vendas": 86
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 330.46,
+    "nota": 4.3,
+    "vendas": 642
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "",
+    "valor": 148.36,
+    "nota": 4.3,
+    "vendas": 2657
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1056.41,
+    "nota": 4.9,
+    "vendas": 2597
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1136.35,
+    "nota": 4.0,
+    "vendas": 1213
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 520.22,
+    "nota": 3.4,
+    "vendas": 3334
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 402.88,
+    "nota": 3.2,
+    "vendas": 3695
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 136.18,
+    "nota": 4.4,
+    "vendas": 803
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 897.81,
+    "nota": 5.0,
+    "vendas": 3447
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 182.88,
+    "nota": 3.5,
+    "vendas": 3097
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2457.71,
+    "nota": 4.9,
+    "vendas": 122
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 55.54,
+    "nota": 3.2,
+    "vendas": "2.519"
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 89.08,
+    "nota": 3.4,
+    "vendas": 4093
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 294.8,
+    "nota": 3.9,
+    "vendas": 2886
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 55.8,
+    "nota": 4.0,
+    "vendas": 2756
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2883.6,
+    "nota": 4.0,
+    "vendas": 3061
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2240.76,
+    "nota": 3.5,
+    "vendas": 3575
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 129.07,
+    "nota": 4.4,
+    "vendas": 3588
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 230.4,
+    "nota": 4.3,
+    "vendas": 817
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": "R$ 4.772,48",
+    "nota": 3.4,
+    "vendas": 139
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 80.78,
+    "nota": 3.4,
+    "vendas": 4467
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2620.07,
+    "nota": 4.1,
+    "vendas": 272
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 831.0,
+    "nota": 4.0,
+    "vendas": 1830
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 711.98,
+    "nota": 3.4,
+    "vendas": 3851
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2365.46,
+    "nota": 4.6,
+    "vendas": 3805
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 103.1,
+    "nota": 4.4,
+    "vendas": 3247
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1505.62,
+    "nota": 4.6,
+    "vendas": 4162
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 146.52,
+    "nota": 4.4,
+    "vendas": 2523
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 95.51,
+    "nota": 3.2,
+    "vendas": 3401
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 824.77,
+    "nota": 3.5,
+    "vendas": 3072
+  },
+  {
+    "item": "",
+    "cat": "Livros",
+    "valor": 89.11,
+    "nota": 4.3,
+    "vendas": 2750
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2562.49,
+    "nota": 5.0,
+    "vendas": 1986
+  },
+  {
+    "item": "",
+    "cat": "Casa e Cozinha",
+    "valor": 351.02,
+    "nota": 3.5,
+    "vendas": 3227
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1107.37,
+    "nota": 4.2,
+    "vendas": 1060
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 240.04,
+    "nota": 4.5,
+    "vendas": 3307
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 231.33,
+    "nota": 4.0,
+    "vendas": 820
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 199.41,
+    "nota": 4.1,
+    "vendas": 3216
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 287.38,
+    "nota": 4.7,
+    "vendas": 1307
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 205.38,
+    "nota": 3.4,
+    "vendas": 3588
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1360.22,
+    "nota": 4.3,
+    "vendas": 232
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 75.12,
+    "nota": 4.9,
+    "vendas": 650
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 86.09,
+    "nota": 4.5,
+    "vendas": 1074
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 732.84,
+    "nota": 4.6,
+    "vendas": 1533
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 200.33,
+    "nota": 3.6,
+    "vendas": 1592
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 336.66,
+    "nota": 4.5,
+    "vendas": 3102
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 422.83,
+    "nota": 3.7,
+    "vendas": 1182
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 207.0,
+    "nota": 5.0,
+    "vendas": 852
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2463.12,
+    "nota": 4.3,
+    "vendas": 882
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": -119.73,
+    "nota": 4.8,
+    "vendas": 765
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4290.09,
+    "nota": 3.9,
+    "vendas": 1708
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 119.79,
+    "nota": 4.6,
+    "vendas": 3394
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4278.13,
+    "nota": 4.3,
+    "vendas": 1727
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 873.08,
+    "nota": 4.8,
+    "vendas": 3698
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1945.52,
+    "nota": 3.2,
+    "vendas": 1468
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 920.78,
+    "nota": 4.3,
+    "vendas": 262
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2928.21,
+    "nota": 5.0,
+    "vendas": 3969
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 72.42,
+    "nota": 3.2,
+    "vendas": 4279
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 127.54,
+    "nota": 3.4,
+    "vendas": 247
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 248.41,
+    "nota": 4.1,
+    "vendas": 1253
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2943.28,
+    "nota": 3.4,
+    "vendas": 1782
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1219.19,
+    "nota": 3.6,
+    "vendas": 1041
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 367.32,
+    "nota": 3.6,
+    "vendas": 758
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 53.64,
+    "nota": 4.4,
+    "vendas": 3831
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 155.46,
+    "nota": 4.0,
+    "vendas": 3281
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2366.0,
+    "nota": 3.6,
+    "vendas": 2307
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": "indisponível",
+    "nota": 4.6,
+    "vendas": 2557
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2431.82,
+    "nota": 4.9,
+    "vendas": 4001
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 102.29,
+    "nota": 4.0,
+    "vendas": 2230
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 240.07,
+    "nota": 4.3,
+    "vendas": 3521
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2662.74,
+    "nota": 3.9,
+    "vendas": 531
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 615.27,
+    "nota": 3.3,
+    "vendas": 4194
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 412.41,
+    "nota": 3.7,
+    "vendas": 4350
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 48.07,
+    "nota": 3.4,
+    "vendas": 2648
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 99.31,
+    "nota": 3.8,
+    "vendas": 600
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2746.8,
+    "nota": 3.9,
+    "vendas": 2580
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2058.59,
+    "nota": 4.4,
+    "vendas": 2699
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2567.49,
+    "nota": 4.6,
+    "vendas": 1910
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 253.07,
+    "nota": 3.7,
+    "vendas": 1743
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 71.77,
+    "nota": 4.2,
+    "vendas": 617
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 102.61,
+    "nota": 4.0,
+    "vendas": 3570
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 255.84,
+    "nota": 3.6,
+    "vendas": 411
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 459.68,
+    "nota": 5.0,
+    "vendas": 3455
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": "R$ 2.161,60",
+    "nota": 3.5,
+    "vendas": 2682
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 86.11,
+    "nota": 4.2,
+    "vendas": 2340
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1367.13,
+    "nota": 4.7,
+    "vendas": 43
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 644.74,
+    "nota": 4.7,
+    "vendas": 3304
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1141.36,
+    "nota": 4.9,
+    "vendas": 325
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 241.88,
+    "nota": 3.3,
+    "vendas": 784
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 97.13,
+    "nota": 3.7,
+    "vendas": 2837
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 118.74,
+    "nota": 4.6,
+    "vendas": 4050
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 58.5,
+    "nota": 3.7,
+    "vendas": 3728
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 517.63,
+    "nota": 4.9,
+    "vendas": 999
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 57.76,
+    "nota": 3.4,
+    "vendas": 1840
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1116.05,
+    "nota": 3.4,
+    "vendas": 2649
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 194.42,
+    "nota": 3.6,
+    "vendas": 726
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2809.66,
+    "nota": 4.7,
+    "vendas": 4408
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2809.66,
+    "nota": 4.7,
+    "vendas": 4408
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 859.03,
+    "nota": 4.9,
+    "vendas": 619
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 375.33,
+    "nota": 4.3,
+    "vendas": 3114
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 428.5,
+    "nota": 4.9,
+    "vendas": 3779
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2163.57,
+    "nota": 4.8,
+    "vendas": 3390
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 245.11,
+    "nota": 3.4,
+    "vendas": 4327
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 195.22,
+    "nota": 4.4,
+    "vendas": 2303
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 252.47,
+    "nota": 4.1,
+    "vendas": 757
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 438.22,
+    "nota": 4.5,
+    "vendas": 2896
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 336.13,
+    "nota": 3.6,
+    "vendas": 1691
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 152.57,
+    "nota": 4.9,
+    "vendas": 498
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2144.21,
+    "nota": 3.6,
+    "vendas": 3159
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2588.34,
+    "nota": 3.8,
+    "vendas": 4327
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 90.21,
+    "nota": 4.6,
+    "vendas": 2559
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 176.92,
+    "nota": 3.5,
+    "vendas": 4137
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2872.6,
+    "nota": 3.6,
+    "vendas": 2983
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 163.83,
+    "nota": 4.8,
+    "vendas": 4211
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2861.99,
+    "nota": 3.5,
+    "vendas": 2281
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 79.03,
+    "nota": 3.8,
+    "vendas": 841
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 128.07,
+    "nota": 3.4,
+    "vendas": 907
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 156.85,
+    "nota": 4.0,
+    "vendas": 2190
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1288.78,
+    "nota": 4.2,
+    "vendas": 2888
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 344.95,
+    "nota": 4.2,
+    "vendas": 2908
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 80.58,
+    "nota": 3.9,
+    "vendas": "muitas"
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 75.12,
+    "nota": 4.0,
+    "vendas": 3034
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2094.14,
+    "nota": 3.9,
+    "vendas": 3466
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2407.1,
+    "nota": 3.9,
+    "vendas": 2265
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 82.99,
+    "nota": 4.1,
+    "vendas": 899
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 753.32,
+    "nota": 3.6,
+    "vendas": 914
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 163.59,
+    "nota": 4.8,
+    "vendas": 2185
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 160.22,
+    "nota": 3.4,
+    "vendas": 1860
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 74.92,
+    "nota": 3.9,
+    "vendas": 3223
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2247.81,
+    "nota": 4.7,
+    "vendas": 2202
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 411.18,
+    "nota": 4.6,
+    "vendas": 2852
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": "indisponível",
+    "nota": 4.3,
+    "vendas": 30
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2216.48,
+    "nota": 4.8,
+    "vendas": 3910
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 130.1,
+    "nota": 8.5,
+    "vendas": 1959
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2052.64,
+    "nota": 3.3,
+    "vendas": 1539
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 262.99,
+    "nota": 3.5,
+    "vendas": 109
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 890.78,
+    "nota": 3.8,
+    "vendas": 1459
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 454.79,
+    "nota": 3.5,
+    "vendas": 84
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 66.18,
+    "nota": 4.1,
+    "vendas": 13
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 521.69,
+    "nota": 4.1,
+    "vendas": 375
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1331.38,
+    "nota": 5.0,
+    "vendas": 1875
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 79.99,
+    "nota": 4.6,
+    "vendas": 774
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2324.05,
+    "nota": 4.5,
+    "vendas": 3712
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": "498,78",
+    "nota": 5.0,
+    "vendas": 2113
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 894.63,
+    "nota": 3.9,
+    "vendas": 116
+  },
+  {
+    "item": "  Camiseta Básica  ",
+    "cat": " Moda ",
+    "valor": 46.33,
+    "nota": 3.8,
+    "vendas": 4247
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1014.53,
+    "nota": 4.8,
+    "vendas": 3972
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2292.85,
+    "nota": 4.1,
+    "vendas": 174
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 152.28,
+    "nota": 4.7,
+    "vendas": 1165
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 49.86,
+    "nota": 3.6,
+    "vendas": 3533
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 44.62,
+    "nota": 3.4,
+    "vendas": 3099
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 214.63,
+    "nota": 3.7,
+    "vendas": 4468
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 821.63,
+    "nota": 4.8,
+    "vendas": 1438
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 458.97,
+    "nota": 3.8,
+    "vendas": 2718
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 144.39,
+    "nota": 4.9,
+    "vendas": 2268
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 142.09,
+    "nota": 4.2,
+    "vendas": 2817
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 60.41,
+    "nota": 4.6,
+    "vendas": 2847
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 137.46,
+    "nota": 3.2,
+    "vendas": 1210
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 744.53,
+    "nota": 4.1,
+    "vendas": 2378
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 71.36,
+    "nota": 3.5,
+    "vendas": 3993
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 134.84,
+    "nota": 3.7,
+    "vendas": 3723
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 897.34,
+    "nota": 4.7,
+    "vendas": 1016
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 994.82,
+    "nota": 3.2,
+    "vendas": 2890
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1007.13,
+    "nota": 3.3,
+    "vendas": 1133
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 56.7,
+    "nota": 4.6,
+    "vendas": 4117
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1047.4,
+    "nota": 4.2,
+    "vendas": 709
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 165.05,
+    "nota": 5.0,
+    "vendas": 1616
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 92.66,
+    "nota": 3.3,
+    "vendas": 1797
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 989.35,
+    "nota": 3.8,
+    "vendas": 3169
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 86.63,
+    "nota": 4.8,
+    "vendas": 2145
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 165.49,
+    "nota": 3.5,
+    "vendas": 3575
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1020.67,
+    "nota": 4.6,
+    "vendas": 1145
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 985.63,
+    "nota": 3.7,
+    "vendas": 3415
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 267.46,
+    "nota": 3.7,
+    "vendas": 2440
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 103.72,
+    "nota": 4.0,
+    "vendas": 1507
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 154.12,
+    "nota": 4.7,
+    "vendas": 791
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 131.14,
+    "nota": 4.4,
+    "vendas": 4132
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 967.81,
+    "nota": 4.0,
+    "vendas": 3508
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 679.0,
+    "nota": 3.9,
+    "vendas": 231
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 248.77,
+    "nota": 4.6,
+    "vendas": 729
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 135.29,
+    "nota": 3.7,
+    "vendas": 1992
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 90.3,
+    "nota": 8.5,
+    "vendas": 4455
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 102.13,
+    "nota": 3.3,
+    "vendas": 3221
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 125.36,
+    "nota": 3.2,
+    "vendas": 4248
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 784.36,
+    "nota": 3.4,
+    "vendas": 2218
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 214.55,
+    "nota": 4.3,
+    "vendas": 2385
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 89.3,
+    "nota": 3.8,
+    "vendas": 503
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2716.32,
+    "nota": 4.4,
+    "vendas": 439
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 160.8,
+    "nota": 3.5,
+    "vendas": 4062
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 116.97,
+    "nota": 4.4,
+    "vendas": "muitas"
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 167.28,
+    "nota": 4.5,
+    "vendas": 57
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 480.37,
+    "nota": 3.6,
+    "vendas": 555
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1137.53,
+    "nota": 4.8,
+    "vendas": 4263
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2272.39,
+    "nota": 3.4,
+    "vendas": 206
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 78.28,
+    "nota": 3.3,
+    "vendas": 1002
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 154.41,
+    "nota": 5.0,
+    "vendas": 1929
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 274.02,
+    "nota": 4.3,
+    "vendas": 3602
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 936.92,
+    "nota": 4.0,
+    "vendas": 182
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1915.34,
+    "nota": 4.5,
+    "vendas": 1976
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2208.12,
+    "nota": 4.5,
+    "vendas": 1646
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 456.67,
+    "nota": 3.7,
+    "vendas": 824
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 89.67,
+    "nota": 4.4,
+    "vendas": 3209
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 149.85,
+    "nota": 3.4,
+    "vendas": 3420
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 78.51,
+    "nota": 3.7,
+    "vendas": 989
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": -86.32,
+    "nota": 4.2,
+    "vendas": 284
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": "263,43",
+    "nota": 4.4,
+    "vendas": 3646
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1145.77,
+    "nota": 3.8,
+    "vendas": 1146
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 795.23,
+    "nota": 4.0,
+    "vendas": 79
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2086.39,
+    "nota": 4.7,
+    "vendas": 4127
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2458.41,
+    "nota": 4.5,
+    "vendas": 3204
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": "R$ 67,32",
+    "nota": 4.4,
+    "vendas": 2887
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 269.62,
+    "nota": 8.5,
+    "vendas": 1152
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 440.92,
+    "nota": 4.4,
+    "vendas": 3232
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4943.07,
+    "nota": 4.4,
+    "vendas": 3089
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 477.42,
+    "nota": 3.5,
+    "vendas": 4158
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 907.23,
+    "nota": 3.4,
+    "vendas": 2659
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 104.63,
+    "nota": 3.8,
+    "vendas": 3312
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3594.71,
+    "nota": 4.7,
+    "vendas": 1308
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 162.32,
+    "nota": 3.4,
+    "vendas": "muitas"
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 251.41,
+    "nota": 5.0,
+    "vendas": 1943
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2859.7,
+    "nota": 3.5,
+    "vendas": 3151
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 103.57,
+    "nota": 3.3,
+    "vendas": 2056
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2083.59,
+    "nota": 4.5,
+    "vendas": 3622
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 51.81,
+    "nota": 8.5,
+    "vendas": 1430
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 197.43,
+    "nota": 4.0,
+    "vendas": 1096
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 256.54,
+    "nota": 3.6,
+    "vendas": 2073
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 449.55,
+    "nota": 3.7,
+    "vendas": 1653
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 122.88,
+    "nota": 4.7,
+    "vendas": 1580
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4426.07,
+    "nota": 4.3,
+    "vendas": 793
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2163.03,
+    "nota": 3.5,
+    "vendas": 47
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 54.83,
+    "nota": 4.2,
+    "vendas": 594
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 203.85,
+    "nota": 4.5,
+    "vendas": 4331
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 408.6,
+    "nota": 3.6,
+    "vendas": 3885
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 75.65,
+    "nota": 4.3,
+    "vendas": 1134
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4204.41,
+    "nota": 4.3,
+    "vendas": 585
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": "indisponível",
+    "nota": 4.6,
+    "vendas": 2448
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2156.05,
+    "nota": 3.6,
+    "vendas": 4433
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 190.38,
+    "nota": 4.7,
+    "vendas": 2379
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 384.13,
+    "nota": 3.8,
+    "vendas": 1298
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 135.42,
+    "nota": 4.2,
+    "vendas": 4246
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 69.9,
+    "nota": 3.9,
+    "vendas": 469
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 321.22,
+    "nota": 3.4,
+    "vendas": 3863
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 421.96,
+    "nota": 3.3,
+    "vendas": 3457
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": "356,78",
+    "nota": 4.8,
+    "vendas": 491
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 116.07,
+    "nota": 4.7,
+    "vendas": 2705
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 1032.44,
+    "nota": 3.3,
+    "vendas": 4048
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4772.05,
+    "nota": 4.2,
+    "vendas": 294
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 58.54,
+    "nota": 4.9,
+    "vendas": 665
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 297.61,
+    "nota": 3.4,
+    "vendas": 346
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2081.96,
+    "nota": 4.1,
+    "vendas": 2874
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 89.17,
+    "nota": 4.6,
+    "vendas": 1870
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1501.71,
+    "nota": 3.2,
+    "vendas": 1612
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 311.58,
+    "nota": 3.9,
+    "vendas": 153
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 297.98,
+    "nota": 3.9,
+    "vendas": 3095
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 155.63,
+    "nota": 4.5,
+    "vendas": 1133
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2444.06,
+    "nota": 4.8,
+    "vendas": 3017
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 44.4,
+    "nota": 4.0,
+    "vendas": 479
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 171.58,
+    "nota": 4.3,
+    "vendas": 1865
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 97.91,
+    "nota": 4.8,
+    "vendas": 4397
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 75.2,
+    "nota": 4.6,
+    "vendas": 2052
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 846.73,
+    "nota": 3.4,
+    "vendas": 1484
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 133.63,
+    "nota": 3.8,
+    "vendas": 2005
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 138.58,
+    "nota": 3.9,
+    "vendas": 1007
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 762.04,
+    "nota": 3.7,
+    "vendas": 4458
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2595.15,
+    "nota": 4.5,
+    "vendas": 2929
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 186.04,
+    "nota": 3.7,
+    "vendas": 3010
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 277.52,
+    "nota": 4.4,
+    "vendas": 4320
+  },
+  {
+    "item": "",
+    "cat": "Eletrodomésticos",
+    "valor": 373.82,
+    "nota": 4.2,
+    "vendas": 860
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 943.84,
+    "nota": 3.9,
+    "vendas": 3988
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 339.21,
+    "nota": 4.8,
+    "vendas": 4272
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 176.56,
+    "nota": 4.2,
+    "vendas": 1010
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 53.94,
+    "nota": 4.6,
+    "vendas": 298
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 203.46,
+    "nota": 4.4,
+    "vendas": 3722
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2069.08,
+    "nota": 4.7,
+    "vendas": 2219
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 412.6,
+    "nota": 3.7,
+    "vendas": 697
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 919.55,
+    "nota": 4.3,
+    "vendas": 4062
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1469.66,
+    "nota": 3.9,
+    "vendas": 368
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 169.78,
+    "nota": 3.5,
+    "vendas": 3536
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": -251.56,
+    "nota": 3.7,
+    "vendas": 4441
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 57.75,
+    "nota": 4.8,
+    "vendas": 2759
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 444.56,
+    "nota": 4.3,
+    "vendas": 229
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 248.59,
+    "nota": 4.3,
+    "vendas": 3507
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 161.48,
+    "nota": 4.6,
+    "vendas": 899
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 287.82,
+    "nota": 4.5,
+    "vendas": 2359
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 295.96,
+    "nota": 4.2,
+    "vendas": 4255
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 351.32,
+    "nota": 3.9,
+    "vendas": 1956
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 148.97,
+    "nota": 3.7,
+    "vendas": 2252
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 5070.97,
+    "nota": 4.6,
+    "vendas": 2428
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 235.78,
+    "nota": 3.3,
+    "vendas": 2251
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 45.75,
+    "nota": 3.7,
+    "vendas": "106"
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2326.11,
+    "nota": 4.4,
+    "vendas": 2171
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2154.52,
+    "nota": 3.2,
+    "vendas": 77
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 582.49,
+    "nota": 3.8,
+    "vendas": 1789
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 75.61,
+    "nota": 4.9,
+    "vendas": 2269
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 75.61,
+    "nota": 4.9,
+    "vendas": 2269
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2007.43,
+    "nota": 4.6,
+    "vendas": 2131
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 398.18,
+    "nota": 4.3,
+    "vendas": 1208
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 73.83,
+    "nota": 3.6,
+    "vendas": 320
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2345.01,
+    "nota": 4.7,
+    "vendas": 2604
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1018.21,
+    "nota": 3.6,
+    "vendas": 2127
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 330.24,
+    "nota": 4.7,
+    "vendas": 2899
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 323.47,
+    "nota": 4.3,
+    "vendas": "muitas"
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2119.65,
+    "nota": 4.0,
+    "vendas": 4191
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3891.94,
+    "nota": 3.8,
+    "vendas": 3047
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 871.8,
+    "nota": 4.4,
+    "vendas": 2324
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 107.67,
+    "nota": 4.3,
+    "vendas": 2956
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": "indisponível",
+    "nota": 4.8,
+    "vendas": 3074
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 533.16,
+    "nota": 3.7,
+    "vendas": 260
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2094.74,
+    "nota": 3.7,
+    "vendas": 1234
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 74.54,
+    "nota": 4.3,
+    "vendas": 2569
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 86.11,
+    "nota": 4.5,
+    "vendas": 2823
+  },
+  {
+    "item": "  Smart TV  TCL  55  ",
+    "cat": " TV e Vídeo ",
+    "valor": 2486.5,
+    "nota": 4.2,
+    "vendas": 1234
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 153.13,
+    "nota": 4.4,
+    "vendas": 638
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 194.37,
+    "nota": 5.0,
+    "vendas": 4496
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 135.77,
+    "nota": 4.5,
+    "vendas": 4328
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1037.52,
+    "nota": 4.4,
+    "vendas": 4267
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 652.93,
+    "nota": 3.6,
+    "vendas": 2405
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 178.19,
+    "nota": 4.6,
+    "vendas": 2970
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 186.88,
+    "nota": 4.5,
+    "vendas": 950
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 163.13,
+    "nota": 4.5,
+    "vendas": 3363
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 42.35,
+    "nota": 4.2,
+    "vendas": 631
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 52.65,
+    "nota": 4.3,
+    "vendas": 3682
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 81.15,
+    "nota": 4.7,
+    "vendas": 1031
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 272.36,
+    "nota": 4.8,
+    "vendas": 1136
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 63.87,
+    "nota": 3.7,
+    "vendas": 2576
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2123.27,
+    "nota": 4.0,
+    "vendas": 1220
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 89.71,
+    "nota": 4.8,
+    "vendas": 1627
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2496.98,
+    "nota": 3.2,
+    "vendas": 994
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 82.24,
+    "nota": 4.2,
+    "vendas": 3854
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 119.8,
+    "nota": 4.8,
+    "vendas": 3539
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1388.83,
+    "nota": 5.0,
+    "vendas": 1089
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 90.45,
+    "nota": 4.9,
+    "vendas": 3464
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 43.21,
+    "nota": 4.5,
+    "vendas": 1982
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 166.52,
+    "nota": 3.8,
+    "vendas": 2762
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 93.42,
+    "nota": 3.4,
+    "vendas": 375
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4668.5,
+    "nota": 3.8,
+    "vendas": 3682
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 94.13,
+    "nota": 4.5,
+    "vendas": 3574
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 174.73,
+    "nota": 4.5,
+    "vendas": 1507
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 153.29,
+    "nota": 4.8,
+    "vendas": 4177
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3760.82,
+    "nota": 3.2,
+    "vendas": 3035
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 947.35,
+    "nota": 3.9,
+    "vendas": 3597
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2205.86,
+    "nota": 4.3,
+    "vendas": 798
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 176.05,
+    "nota": 3.8,
+    "vendas": 4245
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 82.2,
+    "nota": 4.7,
+    "vendas": 3500
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 149.7,
+    "nota": 3.8,
+    "vendas": 1466
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 108.48,
+    "nota": 4.9,
+    "vendas": 1730
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 90.52,
+    "nota": 4.2,
+    "vendas": 2580
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2362.52,
+    "nota": 3.5,
+    "vendas": 2363
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 397.98,
+    "nota": 3.6,
+    "vendas": 1392
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 185.18,
+    "nota": 3.7,
+    "vendas": 874
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 201.28,
+    "nota": 3.5,
+    "vendas": 1699
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 336.48,
+    "nota": 4.6,
+    "vendas": 229
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 80.03,
+    "nota": 4.9,
+    "vendas": 4427
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 332.18,
+    "nota": 3.2,
+    "vendas": 216
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 44.57,
+    "nota": 4.9,
+    "vendas": 3498
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 137.12,
+    "nota": 3.4,
+    "vendas": 3722
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 183.96,
+    "nota": 4.5,
+    "vendas": 987
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 796.86,
+    "nota": 4.1,
+    "vendas": 716
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 152.96,
+    "nota": 4.5,
+    "vendas": 959
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "",
+    "valor": 55.35,
+    "nota": 4.5,
+    "vendas": 1827
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": "indisponível",
+    "nota": 3.5,
+    "vendas": 2752
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 393.2,
+    "nota": 4.5,
+    "vendas": 611
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 192.07,
+    "nota": 8.5,
+    "vendas": 319
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 76.97,
+    "nota": 4.5,
+    "vendas": 4275
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 204.28,
+    "nota": 4.2,
+    "vendas": 296
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 261.35,
+    "nota": 3.6,
+    "vendas": 3086
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 201.75,
+    "nota": 3.7,
+    "vendas": 1245
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 511.87,
+    "nota": 4.5,
+    "vendas": 2320
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 115.8,
+    "nota": 4.8,
+    "vendas": 4234
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 152.46,
+    "nota": 3.2,
+    "vendas": 556
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 469.46,
+    "nota": 3.6,
+    "vendas": 1464
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": "969,57",
+    "nota": 3.7,
+    "vendas": 3120
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 257.45,
+    "nota": 4.3,
+    "vendas": 3971
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 84.41,
+    "nota": 3.5,
+    "vendas": 2463
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 215.54,
+    "nota": 4.4,
+    "vendas": 4020
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 240.2,
+    "nota": 3.8,
+    "vendas": 3945
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 136.67,
+    "nota": 3.4,
+    "vendas": 2358
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 105.09,
+    "nota": 3.8,
+    "vendas": 3485
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2208.49,
+    "nota": 4.9,
+    "vendas": 935
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 53.44,
+    "nota": 4.5,
+    "vendas": 3967
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 476.63,
+    "nota": 4.4,
+    "vendas": 242
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 146.54,
+    "nota": 3.6,
+    "vendas": 3355
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1021.39,
+    "nota": 3.8,
+    "vendas": 2606
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 86.38,
+    "nota": 4.0,
+    "vendas": 3270
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 459.27,
+    "nota": 3.7,
+    "vendas": 1798
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 241.18,
+    "nota": 3.3,
+    "vendas": 3672
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 80.88,
+    "nota": 4.8,
+    "vendas": 4396
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2861.55,
+    "nota": 3.4,
+    "vendas": 2705
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 134.81,
+    "nota": 3.2,
+    "vendas": 177
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 119.26,
+    "nota": 4.5,
+    "vendas": 2894
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 252.77,
+    "nota": 3.3,
+    "vendas": 1729
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 50.54,
+    "nota": 5.0,
+    "vendas": 4393
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 158.02,
+    "nota": 3.6,
+    "vendas": 1327
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 46.87,
+    "nota": 3.6,
+    "vendas": 2042
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1082.8,
+    "nota": 3.2,
+    "vendas": 4318
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2501.25,
+    "nota": 4.6,
+    "vendas": 351
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2027.29,
+    "nota": 3.2,
+    "vendas": 2030
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 917.17,
+    "nota": 3.4,
+    "vendas": 3100
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 240.97,
+    "nota": 4.7,
+    "vendas": 2216
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3643.62,
+    "nota": 4.1,
+    "vendas": 3407
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1072.82,
+    "nota": 4.7,
+    "vendas": 1248
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2712.18,
+    "nota": 4.6,
+    "vendas": 1596
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 78.94,
+    "nota": 4.6,
+    "vendas": 3487
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 86.9,
+    "nota": 3.7,
+    "vendas": 3764
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2225.21,
+    "nota": 4.9,
+    "vendas": 3866
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 129.39,
+    "nota": 3.4,
+    "vendas": 3333
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 275.99,
+    "nota": 3.7,
+    "vendas": 4373
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 72.55,
+    "nota": 3.2,
+    "vendas": 4076
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 134.54,
+    "nota": 3.9,
+    "vendas": 4482
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 154.53,
+    "nota": 3.6,
+    "vendas": 208
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 153.56,
+    "nota": 4.0,
+    "vendas": 3910
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 77.24,
+    "nota": 3.8,
+    "vendas": 1182
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 292.71,
+    "nota": 3.4,
+    "vendas": 1391
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2941.37,
+    "nota": 8.5,
+    "vendas": 2052
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3743.91,
+    "nota": 4.3,
+    "vendas": 3884
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 86.32,
+    "nota": 4.2,
+    "vendas": 1909
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1095.17,
+    "nota": 3.7,
+    "vendas": 2556
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 131.73,
+    "nota": 3.5,
+    "vendas": 2638
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 184.13,
+    "nota": 3.9,
+    "vendas": 50
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 427.31,
+    "nota": 4.6,
+    "vendas": 4008
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 299.88,
+    "nota": 4.9,
+    "vendas": 1936
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 226.7,
+    "nota": 4.1,
+    "vendas": 672
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2433.03,
+    "nota": 3.3,
+    "vendas": 1047
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1141.77,
+    "nota": 4.5,
+    "vendas": 1366
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2541.5,
+    "nota": 4.9,
+    "vendas": 324
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 89.74,
+    "nota": 4.3,
+    "vendas": 4302
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": "R$ 400,27",
+    "nota": 4.8,
+    "vendas": 3430
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 115.18,
+    "nota": 3.4,
+    "vendas": 2415
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 161.15,
+    "nota": 4.4,
+    "vendas": 4285
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 239.43,
+    "nota": 3.9,
+    "vendas": 1364
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "Eletrônicos",
+    "valor": 120.09,
+    "nota": 4.4,
+    "vendas": 3046
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 82.91,
+    "nota": 4.0,
+    "vendas": 1730
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 265.25,
+    "nota": 4.5,
+    "vendas": 1113
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2218.3,
+    "nota": 4.7,
+    "vendas": 85
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 222.97,
+    "nota": 3.5,
+    "vendas": 554
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1211.85,
+    "nota": 3.5,
+    "vendas": 773
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 295.43,
+    "nota": 3.4,
+    "vendas": 3844
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 61.25,
+    "nota": 3.8,
+    "vendas": 1856
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 52.21,
+    "nota": 4.9,
+    "vendas": 2254
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": -178.36,
+    "nota": 4.8,
+    "vendas": 2509
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 52.14,
+    "nota": 3.9,
+    "vendas": 2091
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 304.33,
+    "nota": 4.4,
+    "vendas": 639
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 78.65,
+    "nota": 4.5,
+    "vendas": 2298
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2011.33,
+    "nota": 3.4,
+    "vendas": 4283
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 94.59,
+    "nota": 3.9,
+    "vendas": 2276
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 158.6,
+    "nota": 4.4,
+    "vendas": 3883
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2289.25,
+    "nota": 4.6,
+    "vendas": 1778
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4963.78,
+    "nota": 4.3,
+    "vendas": 1179
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2179.58,
+    "nota": 3.2,
+    "vendas": 642
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 868.44,
+    "nota": 4.7,
+    "vendas": 3489
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 889.84,
+    "nota": 3.7,
+    "vendas": 965
+  },
+  {
+    "item": "Cafeteira Elétrica",
+    "cat": "Eletrodomésticos",
+    "valor": 194.01,
+    "nota": 3.9,
+    "vendas": 3163
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 178.25,
+    "nota": 3.8,
+    "vendas": 4281
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 232.44,
+    "nota": 4.8,
+    "vendas": 1757
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": "R$ 2.551,67",
+    "nota": 4.7,
+    "vendas": 1175
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 91.86,
+    "nota": 4.1,
+    "vendas": 2057
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": "R$ 776,09",
+    "nota": 4.8,
+    "vendas": 2857
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 1823.2,
+    "nota": 3.9,
+    "vendas": 3823
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": -849.16,
+    "nota": 4.0,
+    "vendas": 1569
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 133.56,
+    "nota": 4.9,
+    "vendas": 92
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2545.69,
+    "nota": 4.1,
+    "vendas": 50
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 83.76,
+    "nota": 3.4,
+    "vendas": 3026
+  },
+  {
+    "item": "  Air Fryer 5L  ",
+    "cat": " Eletrodomésticos ",
+    "valor": 400.3,
+    "nota": 3.2,
+    "vendas": 2241
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1051.95,
+    "nota": 4.4,
+    "vendas": 3267
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1177.29,
+    "nota": 4.5,
+    "vendas": 2251
+  },
+  {
+    "item": "Teclado Mecânico",
+    "cat": "Informática",
+    "valor": 210.07,
+    "nota": 4.2,
+    "vendas": 254
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 207.59,
+    "nota": 5.0,
+    "vendas": 3728
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 405.89,
+    "nota": 4.5,
+    "vendas": 4474
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2084.29,
+    "nota": 3.3,
+    "vendas": 1259
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 195.2,
+    "nota": 4.8,
+    "vendas": 1083
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4174.53,
+    "nota": 4.7,
+    "vendas": 464
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 733.6,
+    "nota": 3.3,
+    "vendas": 803
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 275.88,
+    "nota": 4.7,
+    "vendas": 141
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 257.81,
+    "nota": 4.7,
+    "vendas": 2597
+  },
+  {
+    "item": "Câmera Wi-Fi",
+    "cat": "Eletrônicos",
+    "valor": 158.48,
+    "nota": 5.0,
+    "vendas": 3005
+  },
+  {
+    "item": "Livro de Python",
+    "cat": "Livros",
+    "valor": 65.93,
+    "nota": 4.4,
+    "vendas": 3415
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 953.9,
+    "nota": 3.3,
+    "vendas": 4113
+  },
+  {
+    "item": "Fone Bluetooth",
+    "cat": "",
+    "valor": 140.61,
+    "nota": 3.4,
+    "vendas": 3637
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 918.27,
+    "nota": 3.6,
+    "vendas": 4145
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 79.32,
+    "nota": 4.5,
+    "vendas": 31
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 146.88,
+    "nota": 3.8,
+    "vendas": 2802
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 716.16,
+    "nota": 4.5,
+    "vendas": 3797
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 3705.11,
+    "nota": 3.4,
+    "vendas": 712
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2054.53,
+    "nota": 4.3,
+    "vendas": 169
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2427.58,
+    "nota": 3.6,
+    "vendas": 3073
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 593.63,
+    "nota": 4.5,
+    "vendas": 2026
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 179.32,
+    "nota": 4.4,
+    "vendas": 1570
+  },
+  {
+    "item": "Ventilador de Mesa",
+    "cat": "Eletrodomésticos",
+    "valor": 152.78,
+    "nota": 3.4,
+    "vendas": 441
+  },
+  {
+    "item": "Mochila Executiva",
+    "cat": "Acessórios",
+    "valor": 150.27,
+    "nota": 3.5,
+    "vendas": 1155
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 83.93,
+    "nota": 3.6,
+    "vendas": 1547
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 455.12,
+    "nota": 3.5,
+    "vendas": 2421
+  },
+  {
+    "item": "Air Fryer 5L",
+    "cat": "Eletrodomésticos",
+    "valor": 428.34,
+    "nota": 3.7,
+    "vendas": 4018
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 51.31,
+    "nota": 3.8,
+    "vendas": 4289
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 781.92,
+    "nota": 4.4,
+    "vendas": 1401
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1160.72,
+    "nota": 4.3,
+    "vendas": 1280
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 307.32,
+    "nota": 5.0,
+    "vendas": 3559
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 52.52,
+    "nota": 4.4,
+    "vendas": 2369
+  },
+  {
+    "item": "Smart TV  TCL  55",
+    "cat": "TV e Vídeo",
+    "valor": 2452.19,
+    "nota": 4.9,
+    "vendas": 2208
+  },
+  {
+    "item": "Notebook Pro 15",
+    "cat": "Informática",
+    "valor": 4319.54,
+    "nota": 3.6,
+    "vendas": 1792
+  },
+  {
+    "item": "Cadeira de Escritório",
+    "cat": "Móveis",
+    "valor": 638.82,
+    "nota": 4.9,
+    "vendas": 4240
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 941.43,
+    "nota": 4.1,
+    "vendas": 3832
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 84.17,
+    "nota": 4.2,
+    "vendas": 282
+  },
+  {
+    "item": "Tênis Esportivo",
+    "cat": "Moda",
+    "valor": 246.56,
+    "nota": 4.3,
+    "vendas": 69
+  },
+  {
+    "item": "  Smart TV 50  ",
+    "cat": " TV e Vídeo ",
+    "valor": 2136.78,
+    "nota": 3.8,
+    "vendas": 825
+  },
+  {
+    "item": "Smart TV 50",
+    "cat": "TV e Vídeo",
+    "valor": 2526.07,
+    "nota": 3.8,
+    "vendas": 3829
+  },
+  {
+    "item": "Kit de Panelas",
+    "cat": "Casa e Cozinha",
+    "valor": 266.02,
+    "nota": 3.2,
+    "vendas": 3744
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "",
+    "valor": 92.36,
+    "nota": 4.0,
+    "vendas": 3276
+  },
+  {
+    "item": "Mesa para Computador",
+    "cat": "Móveis",
+    "valor": 515.21,
+    "nota": 3.7,
+    "vendas": 3062
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 65.82,
+    "nota": 4.4,
+    "vendas": 2464
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1168.31,
+    "nota": 4.8,
+    "vendas": 4158
+  },
+  {
+    "item": "Notebook Essencial",
+    "cat": "Informática",
+    "valor": 2428.79,
+    "nota": 4.6,
+    "vendas": 3287
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 74.64,
+    "nota": 4.1,
+    "vendas": 2467
+  },
+  {
+    "item": "Mouse sem Fio",
+    "cat": "Informática",
+    "valor": 81.61,
+    "nota": 4.9,
+    "vendas": 1630
+  },
+  {
+    "item": "Jogo de Toalhas",
+    "cat": "Casa e Cozinha",
+    "valor": 98.05,
+    "nota": 3.4,
+    "vendas": 2734
+  },
+  {
+    "item": "Smartphone Moto G",
+    "cat": "Celulares",
+    "valor": 1168.15,
+    "nota": 3.8,
+    "vendas": 1163
+  },
+  {
+    "item": "Camiseta Básica",
+    "cat": "Moda",
+    "valor": 49.16,
+    "nota": 3.5,
+    "vendas": 11
+  },
+  {
+    "item": "Monitor 24 polegadas",
+    "cat": "Informática",
+    "valor": 784.91,
+    "nota": 4.8,
+    "vendas": 2473
+  },
+  {
+    "item": "Liquidificador 1200W",
+    "cat": "Eletrodomésticos",
+    "valor": 135.74,
+    "nota": 8.5,
+    "vendas": 1670
+  },
+  {
+    "item": "Relógio Digital",
+    "cat": "Acessórios",
+    "valor": 76.64,
+    "nota": 3.6,
+    "vendas": 3070
+  },
+  {
+    "item": "Smartphone Galaxy A",
+    "cat": "Celulares",
+    "valor": 1289.3,
+    "nota": 3.8,
+    "vendas": 3861
+  }
+]
