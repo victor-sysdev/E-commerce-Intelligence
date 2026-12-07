@@ -1,64 +1,119 @@
 
 import pandas as pd
+import re
+from pathlib import Path
 
-df_sp = pd.read_json("DADOS/shopee_produtos.json")
+# Localização do projeto
+BASE_DIR = Path(__file__).resolve().parent
 
-df_ml = pd.read_csv("DADOS/mercado_livre_produtos.xlsx - Produtos.csv")
+# Procurar a pasta DADOS
+DADOS_DIR = BASE_DIR / "DADOS"
 
-df_az = pd.read_csv("DADOS/amazon_produtos - amazon_produtos.csv")
+print("Diretório do script:", BASE_DIR)
+print("Diretório dos dados:", DADOS_DIR)
+print("Pasta existe?", DADOS_DIR.exists())
 
+# Importar datasets
+df_sp = pd.read_json(DADOS_DIR / "shopee_produtos.json")
+
+df_ml = pd.read_csv(
+    DADOS_DIR / "mercado_livre_produtos.xlsx - Produtos.csv"
+)
+
+df_az = pd.read_csv(
+    DADOS_DIR / "amazon_produtos - amazon_produtos.csv"
+)
+
+
+# ==========================================
+# 2. PADRONIZAR NOMES DAS COLUNAS
+# ==========================================
 
 df_sp = df_sp.rename(columns={
     'item': 'produto',
     'Produto': 'produto',
-    'cat': 'Categoria',
-    'valor': 'Preco',
-    'Preço': 'Preco',
-    'nota': 'Avaliacao',
-    'Avaliação': 'Avaliacao',
-    'vendas': 'Vendas',
-    'dt': 'Data'
+    'cat': 'categoria',
+    'Categoria': 'categoria',
+    'valor': 'preco',
+    'Preço': 'preco',
+    'Preco': 'preco',
+    'nota': 'avaliacao',
+    'Avaliação': 'avaliacao',
+    'Avaliacao': 'avaliacao',
+    'vendas': 'quantidade',
+    'Vendas': 'quantidade',
+    'dt': 'data',
+    'Data': 'data'
 })
 
 df_ml = df_ml.rename(columns={
     'nome_produto': 'produto',
     'Produto': 'produto',
-    'categoria': 'Categoria',
-    'preco': 'Preco',
-    'Preço': 'Preco',
-    'avaliacao': 'Avaliacao',
-    'Avaliação': 'Avaliacao',
-    'unidades_vendidas': 'Vendas',
-    'data_cadastro': 'Data'
+    'categoria': 'categoria',
+    'Categoria': 'categoria',
+    'preco': 'preco',
+    'Preço': 'preco',
+    'Preco': 'preco',
+    'avaliacao': 'avaliacao',
+    'Avaliação': 'avaliacao',
+    'Avaliacao': 'avaliacao',
+    'unidades_vendidas': 'quantidade',
+    'Vendas': 'quantidade',
+    'data_cadastro': 'data',
+    'Data': 'data'
 })
 
 df_az = df_az.rename(columns={
     'product_name': 'produto',
     'Produto': 'produto',
-    'category': 'Categoria',
-    'price': 'Preco',
-    'Preço': 'Preco',
-    'rating': 'Avaliacao',
-    'Avaliação': 'Avaliacao',
-    'units_sold': 'Vendas',
-    'listing_date': 'Data'
+    'category': 'categoria',
+    'Categoria': 'categoria',
+    'price': 'preco',
+    'Preço': 'preco',
+    'Preco': 'preco',
+    'rating': 'avaliacao',
+    'Avaliação': 'avaliacao',
+    'Avaliacao': 'avaliacao',
+    'units_sold': 'quantidade',
+    'Vendas': 'quantidade',
+    'listing_date': 'data',
+    'Data': 'data'
 })
 
 
+# ==========================================
+# 3. PADRONIZAR ESTRUTURA DOS DATAFRAMES
+# ==========================================
 
 colunas_padrao = [
     'produto',
-    'Categoria',
-    'Preco',
-    'Avaliacao',
-    'Vendas',
-    'Data'
+    'categoria',
+    'preco',
+    'avaliacao',
+    'quantidade',
+    'data'
 ]
 
-df_sp = df_sp.reindex(columns=colunas_padrao)
-df_ml = df_ml.reindex(columns=colunas_padrao)
-df_az = df_az.reindex(columns=colunas_padrao)
+def padronizar_dataframe(df):
 
+    # Resolver possíveis colunas duplicadas
+    if df.columns.duplicated().any():
+        df = df.T.groupby(level=0, sort=False).first().T
+
+    # Manter somente as colunas padronizadas
+    df = df.reindex(columns=colunas_padrao)
+
+    return df
+
+
+df_sp = padronizar_dataframe(df_sp)
+df_ml = padronizar_dataframe(df_ml)
+df_az = padronizar_dataframe(df_az)
+
+
+# ==========================================
+# 4. COMPARAÇÃO DOS DATAFRAMES
+# ==========================================
 
 print("\n========== COMPARAÇÃO DE TABELAS ==========")
 
@@ -72,6 +127,9 @@ print("\nAMAZON:")
 print(df_az.head())
 
 
+# ==========================================
+# 5. UNIFICAR OS DATAFRAMES
+# ==========================================
 
 print("\n========== JUNTANDO TABELAS ==========")
 
@@ -81,137 +139,327 @@ df_vendas = pd.concat(
     ignore_index=True
 )
 
+print("Total de registros:", len(df_vendas))
+
+
+# ==========================================
+# 6. LIMPEZA DOS TEXTOS
+# ==========================================
+
 # Limpar nomes dos produtos
-df_vendas["produto"] = (
-    df_vendas["produto"]
-    .fillna("")
+df_vendas['produto'] = (
+    df_vendas['produto']
+    .fillna('')
     .astype(str)
     .str.strip()
 )
 
-# Padronizar categorias
-df_vendas["Categoria"] = (
-    df_vendas["Categoria"]
-    .fillna("")
+# Limpar categorias
+df_vendas['categoria'] = (
+    df_vendas['categoria']
+    .fillna('')
     .astype(str)
     .str.strip()
 )
 
-# Converter preços para números
-precos = (
-    df_vendas["Preco"]
-    .astype(str)
-    .str.replace("R$", "", regex=False)
-    .str.replace(" ", "", regex=False)
+# Padronizar avaliações como texto
+df_vendas['avaliacao'] = (
+    df_vendas['avaliacao']
+    .astype('string')
+    .str.strip()
+    .str.replace(',', '.', regex=False)
 )
 
-# Tratar separadores decimais brasileiros
-precos = precos.str.replace(".", "", regex=False)
-precos = precos.str.replace(",", ".", regex=False)
 
-df_vendas["Preco"] = pd.to_numeric(
-    precos,
-    errors="coerce"
-)
+# ==========================================
+# 7. TRATAR PREÇOS
+# ==========================================
+
+def tratar_preco(valor):
+
+    if pd.isna(valor):
+        return float('nan')
+
+    valor = str(valor).strip()
+
+    # Remover símbolo da moeda e espaços
+    valor = valor.replace('R$', '')
+    valor = valor.replace(' ', '')
+
+    # Remover caracteres não numéricos,
+    # preservando pontos, vírgulas e sinais
+    valor = re.sub(r'[^0-9,.\-]', '', valor)
+
+    if valor == '':
+        return float('nan')
+
+    # Quando existem ponto e vírgula,
+    # o último separador é considerado decimal
+    if ',' in valor and '.' in valor:
+
+        if valor.rfind(',') > valor.rfind('.'):
+            valor = valor.replace('.', '')
+            valor = valor.replace(',', '.')
+
+        else:
+            valor = valor.replace(',', '')
+
+    # Quando existe somente vírgula
+    elif ',' in valor:
+        valor = valor.replace(',', '.')
+
+    # Quando existe somente ponto
+    elif '.' in valor:
+
+        partes = valor.split('.')
+
+        # Exemplo: 1.500 = 1500
+        if len(partes) > 1 and len(partes[-1]) == 3:
+            valor = valor.replace('.', '')
+
+    return pd.to_numeric(valor, errors='coerce')
+
+
+df_vendas['preco'] = df_vendas['preco'].apply(tratar_preco)
+
+
+# ==========================================
+# 8. CONVERTER TIPOS DE DADOS
+# ==========================================
 
 # Converter avaliações
-df_vendas["Avaliacao"] = pd.to_numeric(
-    df_vendas["Avaliacao"],
-    errors="coerce"
+df_vendas['avaliacao'] = pd.to_numeric(
+    df_vendas['avaliacao'],
+    errors='coerce'
 )
 
-# Converter vendas
-df_vendas["Vendas"] = pd.to_numeric(
-    df_vendas["Vendas"],
-    errors="coerce"
+
+# Converter quantidade de vendas
+def tratar_quantidade(valor):
+
+    if pd.isna(valor):
+        return float('nan')
+
+    valor = str(valor).strip()
+
+    valor = re.sub(r'[^0-9,.\-]', '', valor)
+
+    if valor == '':
+        return float('nan')
+
+    # Remover separadores de milhar
+    # Exemplo: 1.500 ou 1,500 = 1500
+    if re.fullmatch(r'-?\d{1,3}([.,]\d{3})+', valor):
+        valor = valor.replace('.', '').replace(',', '')
+
+    # Caso contrário, interpretar como número
+    else:
+        valor = valor.replace(',', '.')
+
+    return pd.to_numeric(valor, errors='coerce')
+
+
+df_vendas['quantidade'] = df_vendas['quantidade'].apply(
+    tratar_quantidade
 )
+
 
 # Converter datas
-df_vendas["Data"] = pd.to_datetime(
-    df_vendas["Data"],
-    errors="coerce",
+df_vendas['data'] = pd.to_datetime(
+    df_vendas['data'],
+    errors='coerce',
     dayfirst=True
 )
 
+
+# ==========================================
+# 9. IDENTIFICAR INCONSISTÊNCIAS
+# ==========================================
+
 # Produtos sem nome
-sem_nome = df_vendas["produto"].eq("")
+sem_nome = df_vendas['produto'].eq('')
+
 
 # Preços inválidos
 preco_invalido = (
-    df_vendas["Preco"].isna() |
-    (df_vendas["Preco"] <= 0)
+    df_vendas['preco'].isna() |
+    (df_vendas['preco'] <= 0)
 )
+
 
 # Avaliações inválidas
 avaliacao_invalida = (
-    df_vendas["Avaliacao"].isna() |
-    (df_vendas["Avaliacao"] < 0) |
-    (df_vendas["Avaliacao"] > 5)
+    df_vendas['avaliacao'].isna() |
+    (df_vendas['avaliacao'] < 0) |
+    (df_vendas['avaliacao'] > 5)
 )
 
-# Vendas inválidas
+
+# Quantidades inválidas
 vendas_invalidas = (
-    df_vendas["Vendas"].isna() |
-    (df_vendas["Vendas"] < 0)
+    df_vendas['quantidade'].isna() |
+    (df_vendas['quantidade'] < 0) |
+    (df_vendas['quantidade'] % 1 != 0)
 )
+
+
+# Produtos duplicados
+duplicados = df_vendas.duplicated(keep='first')
+
+
+# ==========================================
+# 10. RELATÓRIO DE INCONSISTÊNCIAS
+# ==========================================
 
 print("\n========== RELATÓRIO DE ERROS ==========")
 
 print("Produtos sem nome:", sem_nome.sum())
+
 print("Preços inválidos:", preco_invalido.sum())
+
 print("Avaliações inválidas:", avaliacao_invalida.sum())
+
 print("Vendas inválidas:", vendas_invalidas.sum())
 
+print("Produtos duplicados:", duplicados.sum())
+
+
+# ==========================================
+# 11. SEPARAR REGISTROS VÁLIDOS E REJEITADOS
+# ==========================================
+
+# Combinar todas as condições de erro
 erros = (
     sem_nome |
     preco_invalido |
     avaliacao_invalida |
-    vendas_invalidas
+    vendas_invalidas |
+    duplicados
 )
 
+
+# Criar cópia dos registros rejeitados
 rejeitados = df_vendas.loc[erros].copy()
 
+
+# Criar cópia dos registros válidos
 validos = df_vendas.loc[~erros].copy()
 
 
+# Identificar os motivos de rejeição
+def identificar_motivos(indice):
+
+    motivos = []
+
+    if sem_nome.loc[indice]:
+        motivos.append('Produto sem nome')
+
+    if preco_invalido.loc[indice]:
+        motivos.append('Preço inválido')
+
+    if avaliacao_invalida.loc[indice]:
+        motivos.append('Avaliação inválida')
+
+    if vendas_invalidas.loc[indice]:
+        motivos.append('Quantidade de vendas inválida')
+
+    if duplicados.loc[indice]:
+        motivos.append('Produto duplicado')
+
+    return '; '.join(motivos)
+
+
+rejeitados['motivo_rejeicao'] = [
+    identificar_motivos(indice)
+    for indice in rejeitados.index
+]
+
+
+# ==========================================
+# 12. RELATÓRIO FINAL
+# ==========================================
 
 print("\n========== RESULTADO FINAL ==========")
 
 print("Registros originais:", len(df_vendas))
+
 print("Registros válidos:", len(validos))
+
 print("Registros rejeitados:", len(rejeitados))
 
+
 print("\nPRODUTOS VÁLIDOS:")
-print(validos)
+print(validos.head(20))
+
 
 print("\nPRODUTOS REJEITADOS:")
-print(rejeitados)
+print(rejeitados.head(20))
 
 
+# ==========================================
+# 13. EXPORTAR ARQUIVOS
+# ==========================================
+
+# Consolidar todos os registros
+df_consolidado = df_vendas.copy()
+
+df_consolidado['status'] = 'válido'
+
+df_consolidado.loc[erros, 'status'] = 'rejeitado'
+
+
+# Exportar produtos válidos
 validos.to_csv(
     "produtos_validos.csv",
     index=False,
     encoding="utf-8-sig"
 )
 
+
+# Exportar produtos rejeitados
 rejeitados.to_csv(
     "produtos_rejeitados.csv",
     index=False,
     encoding="utf-8-sig"
 )
 
-df_vendas.to_csv(
+
+# Exportar todos os produtos consolidados
+df_consolidado.to_csv(
     "produtos_consolidados.csv",
     index=False,
     encoding="utf-8-sig"
 )
 
 
+# ==========================================
+# 14. CONFERÊNCIA DOS RESULTADOS
+# ==========================================
+
 print("\n========== PROCESSAMENTO CONCLUÍDO ==========")
 
 print("Arquivos gerados:")
+
 print("1. produtos_validos.csv")
 print("2. produtos_rejeitados.csv")
 print("3. produtos_consolidados.csv")
 
-print("\nTotal de produtos processados:", len(df_vendas))
+
+print("\n===== DATAFRAME FINAL =====")
+
+print(validos.head())
+
+
+print("\nINFORMAÇÕES DOS DADOS:")
+
+validos.info()
+
+
+print("\nVALORES AUSENTES:")
+
+print(validos.isnull().sum())
+
+
+print("\nQUANTIDADE DE REGISTROS VÁLIDOS:")
+
+print(len(validos))
